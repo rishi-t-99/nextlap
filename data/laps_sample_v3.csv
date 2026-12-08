@@ -71266,3 +71266,950 @@ BEA,Haas F1 Team,2026,22,Lusail,HARD,21,True,3,52,28.4,25.0,0.0,False,88.367,53,
 BEA,Haas F1 Team,2026,22,Lusail,HARD,22,True,3,53,28.4,25.0,0.0,False,88.292,54,88.185
 BEA,Haas F1 Team,2026,22,Lusail,HARD,23,True,3,54,28.3,24.9,0.0,False,88.185,55,88.204
 BEA,Haas F1 Team,2026,22,Lusail,HARD,24,True,3,55,28.1,24.8,0.0,False,88.204,56,87.991
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,6,False,1,3,30.8,26.3,0.0,False,89.53,4,89.673
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,7,False,1,4,30.8,26.3,0.0,False,89.673,5,89.56
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,8,False,1,5,30.4,26.3,0.0,False,89.56,6,89.608
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,9,False,1,6,30.5,26.3,0.0,False,89.608,7,89.633
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,10,False,1,7,30.5,26.3,0.0,False,89.633,8,89.758
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,11,False,1,8,30.4,26.2,0.0,False,89.758,9,89.992
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,12,False,1,9,30.4,26.3,0.0,False,89.992,10,90.191
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,13,False,1,10,30.1,26.2,0.0,False,90.191,11,90.238
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,14,False,1,11,30.2,26.2,0.0,False,90.238,12,90.118
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,15,False,1,12,30.2,26.1,0.0,False,90.118,13,90.252
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,16,False,1,13,30.4,26.1,0.0,False,90.252,14,90.499
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,17,False,1,14,30.3,26.1,0.0,False,90.499,15,90.369
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,18,False,1,15,30.0,26.1,0.0,False,90.369,16,90.72
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,19,False,1,16,30.1,26.1,0.0,False,90.72,17,90.272
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,20,False,1,17,29.8,26.1,0.0,False,90.272,18,90.162
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,21,False,1,18,29.9,26.0,0.0,False,90.162,19,90.395
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,22,False,1,19,29.9,26.0,0.0,False,90.395,20,90.108
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,23,False,1,20,29.8,26.0,0.0,False,90.108,21,90.0
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,24,False,1,21,29.5,26.0,0.0,False,90.0,22,90.153
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,25,False,1,22,29.6,25.9,0.0,False,90.153,23,90.383
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,26,False,1,23,29.7,25.9,0.0,False,90.383,24,90.176
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,27,False,1,24,29.4,25.9,0.0,False,90.176,25,89.987
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,28,False,1,25,29.3,25.8,0.0,False,89.987,26,90.007
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,29,False,1,26,29.3,25.8,0.0,False,90.007,27,89.926
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,30,False,1,27,29.5,25.8,0.0,False,89.926,28,90.072
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,31,False,1,28,29.4,25.8,0.0,False,90.072,29,90.329
+NOR,McLaren,2026,23,Yas Marina Circuit,SOFT,32,False,1,29,29.4,25.8,0.0,False,90.329,30,90.423
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,33,29.0,25.7,0.0,False,87.949,34,88.693
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,34,29.2,25.7,0.0,False,88.693,35,88.064
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,35,28.9,25.7,0.0,False,88.064,36,88.327
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,36,29.1,25.7,0.0,False,88.327,37,88.201
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,40,29.1,25.6,0.0,False,88.016,41,88.349
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,41,29.1,25.6,0.0,False,88.349,42,88.656
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,42,28.8,25.6,0.0,False,88.656,43,88.645
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,43,29.0,25.6,0.0,False,88.645,44,88.529
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,44,28.9,25.7,0.0,False,88.529,45,88.664
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,45,28.9,25.7,0.0,False,88.664,46,88.691
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,46,29.0,25.6,0.0,False,88.691,47,88.697
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,47,29.0,25.6,0.0,False,88.697,48,88.832
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,48,28.9,25.6,0.0,False,88.832,49,88.687
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,49,28.9,25.6,0.0,False,88.687,50,88.84
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,19,True,2,50,28.8,25.6,0.0,False,88.84,51,88.763
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,20,True,2,51,28.7,25.5,0.0,False,88.763,52,90.434
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,21,True,2,52,28.7,25.5,0.0,False,90.434,53,90.134
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,22,True,2,53,28.7,25.6,0.0,False,90.134,54,90.827
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,23,True,2,54,28.5,25.6,0.0,False,90.827,55,89.422
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,24,True,2,55,28.6,25.5,0.0,False,89.422,56,89.31
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,25,True,2,56,28.7,25.5,0.0,False,89.31,57,90.111
+NOR,McLaren,2026,23,Yas Marina Circuit,MEDIUM,26,True,2,57,28.5,25.5,0.0,False,90.111,58,90.325
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,6,False,1,3,30.8,26.3,0.0,False,89.22,4,89.296
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,7,False,1,4,30.8,26.3,0.0,False,89.296,5,89.348
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,8,False,1,5,30.4,26.3,0.0,False,89.348,6,89.512
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,9,False,1,6,30.5,26.3,0.0,False,89.512,7,89.545
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,10,False,1,7,30.5,26.3,0.0,False,89.545,8,89.653
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,11,False,1,8,30.4,26.2,0.0,False,89.653,9,89.929
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,12,False,1,9,30.4,26.3,0.0,False,89.929,10,89.962
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,13,False,1,10,30.1,26.2,0.0,False,89.962,11,90.049
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,14,False,1,11,30.2,26.2,0.0,False,90.049,12,90.076
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,15,False,1,12,30.2,26.1,0.0,False,90.076,13,90.099
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,16,30.1,26.1,0.0,False,88.836,17,89.096
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,17,29.8,26.1,0.0,False,89.096,18,89.183
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,18,29.9,26.0,0.0,False,89.183,19,89.241
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,19,29.9,26.0,0.0,False,89.241,20,89.407
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,20,29.8,26.0,0.0,False,89.407,21,89.189
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,21,29.5,26.0,0.0,False,89.189,22,89.594
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,22,29.6,25.9,0.0,False,89.594,23,89.278
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,23,29.7,25.9,0.0,False,89.278,24,89.669
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,24,29.4,25.9,0.0,False,89.669,25,89.727
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,25,29.3,25.8,0.0,False,89.727,26,89.696
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,26,29.3,25.8,0.0,False,89.696,27,90.016
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,27,29.5,25.8,0.0,False,90.016,28,89.929
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,28,29.4,25.8,0.0,False,89.929,29,91.425
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,29,29.4,25.8,0.0,False,91.425,30,90.148
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,30,29.3,25.8,0.0,False,90.148,31,90.233
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,31,29.4,25.8,0.0,False,90.233,32,90.492
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,32,29.3,25.7,0.0,False,90.492,33,91.058
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,2,True,3,36,29.1,25.7,0.0,False,87.335,37,87.801
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,6,True,3,40,28.9,25.6,0.0,False,87.364,41,87.656
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,7,True,3,41,29.1,25.6,0.0,False,87.656,42,88.151
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,8,True,3,42,28.8,25.6,0.0,False,88.151,43,88.026
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,9,True,3,43,29.0,25.6,0.0,False,88.026,44,87.921
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,10,True,3,44,28.9,25.7,0.0,False,87.921,45,87.987
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,11,True,3,45,28.9,25.7,0.0,False,87.987,46,88.064
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,12,True,3,46,29.0,25.6,0.0,False,88.064,47,88.373
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,13,True,3,47,29.0,25.6,0.0,False,88.373,48,88.495
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,14,True,3,48,28.9,25.6,0.0,False,88.495,49,88.19
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,15,True,3,49,28.9,25.6,0.0,False,88.19,50,88.617
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,16,True,3,50,28.8,25.6,0.0,False,88.617,51,88.533
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,17,True,3,51,28.7,25.5,0.0,False,88.533,52,88.392
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,18,True,3,52,28.7,25.5,0.0,False,88.392,53,88.195
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,19,True,3,53,28.7,25.6,0.0,False,88.195,54,88.53
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,20,True,3,54,28.5,25.6,0.0,False,88.53,55,88.411
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,21,True,3,55,28.6,25.5,0.0,False,88.411,56,88.847
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,22,True,3,56,28.7,25.5,0.0,False,88.847,57,88.048
+VER,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,23,True,3,57,28.5,25.5,0.0,False,88.048,58,88.575
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,90.686,4,90.412
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,90.412,5,90.835
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,90.835,6,91.184
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,91.184,7,91.02
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,91.02,8,90.974
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,90.974,9,91.294
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,91.294,10,91.18
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,91.18,11,91.301
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.2,26.2,0.0,False,91.301,12,91.763
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,91.763,13,91.621
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,91.621,14,91.852
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,17,29.8,26.0,0.0,False,90.351,18,90.426
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,18,29.9,26.0,0.0,False,90.426,19,90.84
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,19,29.8,26.0,0.0,False,90.84,20,91.555
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,20,29.5,26.0,0.0,False,91.555,21,91.165
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,21,29.8,26.0,0.0,False,91.165,22,91.266
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,22,29.7,25.9,0.0,False,91.266,23,91.035
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,23,29.7,25.9,0.0,False,91.035,24,90.981
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,24,29.3,25.8,0.0,False,90.981,25,91.062
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,25,29.4,25.8,0.0,False,91.062,26,91.196
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,26,29.5,25.8,0.0,False,91.196,27,91.233
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,27,29.4,25.8,0.0,False,91.233,28,91.98
+BOR,Audi,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,28,29.4,25.8,0.0,False,91.98,29,92.115
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,2,True,3,32,29.1,25.7,0.0,False,89.906,33,90.671
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,3,True,3,33,29.2,25.7,0.0,False,90.671,34,90.051
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,4,True,3,34,29.0,25.7,0.0,False,90.051,35,89.754
+BOR,Audi,2026,23,Yas Marina Circuit,SOFT,5,True,3,35,29.1,25.7,0.0,False,89.754,36,90.018
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,89.606,4,89.477
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,89.477,5,89.578
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,89.578,6,89.873
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,89.873,7,89.777
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,89.777,8,89.608
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,89.608,9,89.912
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,89.912,10,89.836
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,89.836,11,89.951
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.2,26.2,0.0,False,89.951,12,89.99
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,89.99,13,90.317
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.4,26.1,0.0,False,90.317,14,90.15
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,17,29.8,26.0,0.0,False,89.022,18,88.836
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,18,29.9,26.0,0.0,False,88.836,19,89.1
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,19,29.8,26.0,0.0,False,89.1,20,88.914
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,20,29.8,26.0,0.0,False,88.914,21,89.211
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,21,29.5,26.0,0.0,False,89.211,22,89.341
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,22,29.6,25.9,0.0,False,89.341,23,89.989
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,23,29.7,25.9,0.0,False,89.989,24,90.7
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,24,29.4,25.9,0.0,False,90.7,25,92.18
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,25,29.3,25.8,0.0,False,92.18,26,90.222
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,26,29.3,25.8,0.0,False,90.222,27,90.147
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,27,29.4,25.8,0.0,False,90.147,28,91.324
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,28,29.4,25.8,0.0,False,91.324,29,90.826
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,29,29.4,25.8,0.0,False,90.826,30,90.72
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,30,29.3,25.8,0.0,False,90.72,31,90.875
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,31,29.1,25.7,0.0,False,90.875,32,90.827
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,32,29.3,25.7,0.0,False,90.827,33,91.148
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,33,29.0,25.7,0.0,False,91.148,34,90.983
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,8,False,3,40,28.9,25.6,0.0,False,88.109,41,88.212
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,9,False,3,41,29.1,25.6,0.0,False,88.212,42,88.241
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,10,False,3,42,28.9,25.6,0.0,False,88.241,43,88.503
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,11,False,3,43,29.0,25.6,0.0,False,88.503,44,88.126
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,12,False,3,44,28.9,25.7,0.0,False,88.126,45,88.371
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,13,False,3,45,28.9,25.7,0.0,False,88.371,46,88.327
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,14,False,3,46,28.9,25.7,0.0,False,88.327,47,88.237
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,15,False,3,47,29.0,25.6,0.0,False,88.237,48,88.231
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,16,False,3,48,28.8,25.6,0.0,False,88.231,49,88.532
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,17,False,3,49,28.9,25.6,0.0,False,88.532,50,88.571
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,18,False,3,50,28.9,25.6,0.0,False,88.571,51,88.566
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,19,False,3,51,28.7,25.5,0.0,False,88.566,52,88.663
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,20,False,3,52,28.5,25.5,0.0,False,88.663,53,88.884
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,21,False,3,53,28.7,25.6,0.0,False,88.884,54,88.614
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,22,False,3,54,28.5,25.6,0.0,False,88.614,55,89.016
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,23,False,3,55,28.6,25.5,0.0,False,89.016,56,89.293
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,24,False,3,56,28.7,25.5,0.0,False,89.293,57,88.989
+HAD,Red Bull Racing,2026,23,Yas Marina Circuit,SOFT,25,False,3,57,28.5,25.5,0.0,False,88.989,58,88.659
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,90.115,4,90.366
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,90.366,5,90.254
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,90.254,6,90.432
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,90.432,7,90.635
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,90.635,8,90.503
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,90.503,9,90.928
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,90.928,10,90.854
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,90.854,11,90.827
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.2,26.2,0.0,False,90.827,12,91.267
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,91.267,13,91.01
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.4,26.1,0.0,False,91.01,14,91.145
+GAS,Alpine,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,91.145,15,91.161
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,18,29.9,26.0,0.0,False,90.027,19,91.036
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,19,29.8,26.0,0.0,False,91.036,20,90.136
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,20,29.5,26.0,0.0,False,90.136,21,90.215
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,21,29.8,26.0,0.0,False,90.215,22,90.292
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,22,29.7,25.9,0.0,False,90.292,23,90.298
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,23,29.7,25.9,0.0,False,90.298,24,90.448
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,24,29.3,25.8,0.0,False,90.448,25,90.333
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,25,29.4,25.8,0.0,False,90.333,26,90.546
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,26,29.5,25.8,0.0,False,90.546,27,90.711
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,27,29.4,25.8,0.0,False,90.711,28,90.458
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,28,29.4,25.8,0.0,False,90.458,29,90.501
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,29,29.4,25.8,0.0,False,90.501,30,90.708
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,30,29.4,25.8,0.0,False,90.708,31,90.637
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,31,29.1,25.7,0.0,False,90.637,32,90.788
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,32,29.1,25.7,0.0,False,90.788,33,90.797
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,33,29.0,25.7,0.0,False,90.797,34,90.741
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,34,29.0,25.7,0.0,False,90.741,35,90.682
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,19,True,2,35,28.9,25.7,0.0,False,90.682,36,90.519
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,20,True,2,36,29.1,25.7,0.0,False,90.519,37,90.404
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,23,True,2,39,29.1,25.6,0.0,False,91.87,40,90.407
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,24,True,2,40,28.9,25.6,0.0,False,90.407,41,90.54
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,25,True,2,41,28.8,25.6,0.0,False,90.54,42,90.587
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,26,True,2,42,28.9,25.6,0.0,False,90.587,43,90.311
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,27,True,2,43,28.9,25.7,0.0,False,90.311,44,90.493
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,28,True,2,44,28.9,25.7,0.0,False,90.493,45,90.861
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,29,True,2,45,29.0,25.6,0.0,False,90.861,46,90.541
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,30,True,2,46,28.9,25.7,0.0,False,90.541,47,90.24
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,31,True,2,47,28.9,25.6,0.0,False,90.24,48,90.38
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,32,True,2,48,28.8,25.6,0.0,False,90.38,49,90.265
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,33,True,2,49,28.8,25.6,0.0,False,90.265,50,90.336
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,34,True,2,50,28.9,25.6,0.0,False,90.336,51,90.316
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,35,True,2,51,28.7,25.5,0.0,False,90.316,52,90.344
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,36,True,2,52,28.5,25.5,0.0,False,90.344,53,90.299
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,37,True,2,53,28.5,25.6,0.0,False,90.299,54,90.582
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,38,True,2,54,28.5,25.6,0.0,False,90.582,55,90.348
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,39,True,2,55,28.7,25.5,0.0,False,90.348,56,90.339
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,40,True,2,56,28.6,25.5,0.0,False,90.339,57,90.851
+GAS,Alpine,2026,23,Yas Marina Circuit,MEDIUM,41,True,2,57,0.0,25.5,0.0,False,90.851,58,90.54
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,3,True,1,3,30.8,26.3,0.0,False,93.026,4,92.044
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,4,True,1,4,30.8,26.3,0.0,False,92.044,5,92.246
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,5,True,1,5,30.1,26.3,0.0,False,92.246,6,92.917
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,6,True,1,6,30.5,26.3,0.0,False,92.917,7,93.095
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,7,True,1,7,30.1,26.3,0.0,False,93.095,8,93.402
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,8,True,1,8,30.4,26.2,0.0,False,93.402,9,94.554
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,9,True,1,9,30.2,26.2,0.0,False,94.554,10,94.27
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,10,True,1,10,30.1,26.2,0.0,False,94.27,11,94.171
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,11,True,1,11,30.4,26.1,0.0,False,94.171,12,94.269
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,12,True,1,12,30.2,26.1,0.0,False,94.269,13,94.397
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,13,True,1,13,30.1,26.1,0.0,False,94.397,14,94.184
+PER,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,14,True,1,14,30.0,26.1,0.0,False,94.184,15,95.078
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,2,True,2,18,29.9,26.0,0.0,False,92.829,19,91.082
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,3,True,2,19,29.8,26.0,0.0,False,91.082,20,91.09
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,4,True,2,20,29.5,26.0,0.0,False,91.09,21,91.418
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,5,True,2,21,29.6,25.9,0.0,False,91.418,22,95.084
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,6,True,2,22,29.7,25.9,0.0,False,95.084,23,92.486
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,7,True,2,23,29.4,25.9,0.0,False,92.486,24,93.112
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,8,True,2,24,29.4,25.8,0.0,False,93.112,25,91.587
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,9,True,2,25,29.3,25.8,0.0,False,91.587,26,91.945
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,10,True,2,26,29.4,25.8,0.0,False,91.945,27,92.304
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,11,True,2,27,29.4,25.8,0.0,False,92.304,28,92.445
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,12,True,2,28,29.4,25.8,0.0,False,92.445,29,93.009
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,13,True,2,29,29.3,25.8,0.0,False,93.009,30,92.673
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,14,True,2,30,29.1,25.7,0.0,False,92.673,31,92.505
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,15,True,2,31,29.3,25.7,0.0,False,92.505,32,92.544
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,16,True,2,32,29.0,25.7,0.0,False,92.544,33,92.544
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,17,True,2,33,29.2,25.7,0.0,False,92.544,34,92.614
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,18,True,2,34,28.9,25.7,0.0,False,92.614,35,93.437
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,19,True,2,35,29.1,25.7,0.0,False,93.437,36,92.183
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,2,True,3,39,28.9,25.6,0.0,False,90.157,40,90.322
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,3,True,3,40,28.8,25.6,0.0,False,90.322,41,90.291
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,4,True,3,41,28.9,25.6,0.0,False,90.291,42,90.228
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,5,True,3,42,28.9,25.7,0.0,False,90.228,43,90.343
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,6,True,3,43,28.9,25.7,0.0,False,90.343,44,90.301
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,7,True,3,44,29.0,25.6,0.0,False,90.301,45,90.586
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,8,True,3,45,28.9,25.7,0.0,False,90.586,46,90.343
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,9,True,3,46,28.9,25.6,0.0,False,90.343,47,90.622
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,10,True,3,47,28.8,25.6,0.0,False,90.622,48,90.54
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,11,True,3,48,28.8,25.6,0.0,False,90.54,49,90.862
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,12,True,3,49,28.9,25.6,0.0,False,90.862,50,90.858
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,13,True,3,50,28.7,25.5,0.0,False,90.858,51,91.033
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,14,True,3,51,28.5,25.5,0.0,False,91.033,52,94.25
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,15,True,3,52,28.5,25.6,0.0,False,94.25,53,91.568
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,16,True,3,53,28.5,25.6,0.0,False,91.568,54,95.085
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,17,True,3,54,28.7,25.5,0.0,False,95.085,55,93.764
+PER,Cadillac,2026,23,Yas Marina Circuit,SOFT,18,True,3,55,28.5,25.5,0.0,False,93.764,56,91.247
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,6,False,1,3,30.8,26.3,0.0,False,89.348,4,89.271
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,7,False,1,4,30.8,26.3,0.0,False,89.271,5,89.241
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,8,False,1,5,30.4,26.3,0.0,False,89.241,6,89.488
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,9,False,1,6,30.5,26.3,0.0,False,89.488,7,89.419
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,10,False,1,7,30.5,26.3,0.0,False,89.419,8,89.571
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,11,False,1,8,30.4,26.2,0.0,False,89.571,9,89.806
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,12,False,1,9,30.4,26.3,0.0,False,89.806,10,89.704
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,13,False,1,10,30.1,26.2,0.0,False,89.704,11,89.804
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,14,False,1,11,30.2,26.2,0.0,False,89.804,12,89.89
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,15,False,1,12,30.2,26.1,0.0,False,89.89,13,89.922
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,16,False,1,13,30.4,26.1,0.0,False,89.922,14,90.311
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,17,29.8,26.0,0.0,False,88.859,18,89.04
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,18,29.9,26.0,0.0,False,89.04,19,89.064
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,19,29.9,26.0,0.0,False,89.064,20,89.222
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,20,29.8,26.0,0.0,False,89.222,21,89.238
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,21,29.5,26.0,0.0,False,89.238,22,89.187
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,22,29.6,25.9,0.0,False,89.187,23,89.518
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,23,29.7,25.9,0.0,False,89.518,24,89.494
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,24,29.4,25.9,0.0,False,89.494,25,89.496
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,25,29.3,25.8,0.0,False,89.496,26,89.455
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,26,29.3,25.8,0.0,False,89.455,27,89.662
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,27,29.5,25.8,0.0,False,89.662,28,89.667
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,28,29.4,25.8,0.0,False,89.667,29,89.877
+ANT,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,29,29.4,25.8,0.0,False,89.877,30,89.604
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,5,False,3,33,29.0,25.7,0.0,False,88.579,34,88.648
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,6,False,3,34,29.2,25.7,0.0,False,88.648,35,88.585
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,7,False,3,35,28.9,25.7,0.0,False,88.585,36,88.512
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,8,False,3,36,29.1,25.7,0.0,False,88.512,37,88.579
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,12,False,3,40,29.1,25.6,0.0,False,88.245,41,88.328
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,13,False,3,41,29.1,25.6,0.0,False,88.328,42,88.271
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,14,False,3,42,28.8,25.6,0.0,False,88.271,43,88.349
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,15,False,3,43,29.0,25.6,0.0,False,88.349,44,88.639
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,16,False,3,44,28.9,25.7,0.0,False,88.639,45,88.387
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,17,False,3,45,28.9,25.7,0.0,False,88.387,46,88.226
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,18,False,3,46,29.0,25.6,0.0,False,88.226,47,88.444
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,19,False,3,47,29.0,25.6,0.0,False,88.444,48,88.362
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,20,False,3,48,28.9,25.6,0.0,False,88.362,49,89.578
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,21,False,3,49,28.9,25.6,0.0,False,89.578,50,88.689
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,22,False,3,50,28.8,25.6,0.0,False,88.689,51,88.539
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,23,False,3,51,28.7,25.5,0.0,False,88.539,52,88.374
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,24,False,3,52,28.7,25.5,0.0,False,88.374,53,89.137
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,25,False,3,53,28.7,25.6,0.0,False,89.137,54,89.062
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,26,False,3,54,28.5,25.6,0.0,False,89.062,55,88.397
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,27,False,3,55,28.6,25.5,0.0,False,88.397,56,88.466
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,28,False,3,56,28.7,25.5,0.0,False,88.466,57,88.494
+ANT,Mercedes,2026,23,Yas Marina Circuit,SOFT,29,False,3,57,28.5,25.5,0.0,False,88.494,58,88.515
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,91.431,4,91.114
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,91.114,5,91.18
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.1,26.3,0.0,False,91.18,6,91.542
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,91.542,7,92.515
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.1,26.3,0.0,False,92.515,8,91.616
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,91.616,9,91.914
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.2,26.2,0.0,False,91.914,10,92.199
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,92.199,11,92.135
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.4,26.1,0.0,False,92.135,12,92.155
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,92.155,13,92.639
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,92.639,14,92.572
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,17,29.8,26.0,0.0,False,90.581,18,90.769
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,18,29.9,26.0,0.0,False,90.769,19,90.446
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,19,29.8,26.0,0.0,False,90.446,20,90.488
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,20,29.5,26.0,0.0,False,90.488,21,90.635
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,21,29.8,26.0,0.0,False,90.635,22,90.621
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,22,29.7,25.9,0.0,False,90.621,23,91.256
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,23,29.7,25.9,0.0,False,91.256,24,91.383
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,24,29.3,25.8,0.0,False,91.383,25,91.558
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,25,29.4,25.8,0.0,False,91.558,26,91.519
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,26,29.5,25.8,0.0,False,91.519,27,91.649
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,27,29.4,25.8,0.0,False,91.649,28,91.647
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,28,29.4,25.8,0.0,False,91.647,29,91.727
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,29,29.4,25.8,0.0,False,91.727,30,91.832
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,30,29.4,25.8,0.0,False,91.832,31,91.827
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,31,29.3,25.7,0.0,False,91.827,32,92.19
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,32,29.1,25.7,0.0,False,92.19,33,91.97
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,33,29.2,25.7,0.0,False,91.97,34,91.99
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,19,True,2,34,29.0,25.7,0.0,False,91.99,35,92.37
+ALO,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,20,True,2,35,29.1,25.7,0.0,False,92.37,36,91.698
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,2,True,3,39,29.1,25.6,0.0,False,89.172,40,89.187
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,3,True,3,40,29.1,25.6,0.0,False,89.187,41,89.415
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,4,True,3,41,28.8,25.6,0.0,False,89.415,42,91.127
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,5,True,3,42,29.0,25.6,0.0,False,91.127,43,91.042
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,6,True,3,43,28.9,25.7,0.0,False,91.042,44,91.677
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,7,True,3,44,28.9,25.7,0.0,False,91.677,45,91.369
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,8,True,3,45,29.0,25.6,0.0,False,91.369,46,89.945
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,9,True,3,46,29.0,25.6,0.0,False,89.945,47,89.886
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,10,True,3,47,28.9,25.6,0.0,False,89.886,48,89.42
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,11,True,3,48,28.9,25.6,0.0,False,89.42,49,89.662
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,12,True,3,49,28.8,25.6,0.0,False,89.662,50,89.843
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,13,True,3,50,28.7,25.5,0.0,False,89.843,51,89.815
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,14,True,3,51,28.7,25.5,0.0,False,89.815,52,91.135
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,15,True,3,52,28.7,25.6,0.0,False,91.135,53,90.269
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,16,True,3,53,28.5,25.6,0.0,False,90.269,54,90.981
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,17,True,3,54,28.6,25.5,0.0,False,90.981,55,90.461
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,18,True,3,55,28.7,25.5,0.0,False,90.461,56,90.956
+ALO,Aston Martin,2026,23,Yas Marina Circuit,SOFT,19,True,3,56,28.5,25.5,0.0,False,90.956,57,92.281
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,89.856,4,89.779
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,89.779,5,89.712
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,89.712,6,90.169
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,90.169,7,89.871
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,89.871,8,90.22
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,90.22,9,90.26
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,90.26,10,90.547
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,90.547,11,90.28
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.2,26.2,0.0,False,90.28,12,90.541
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,90.541,13,90.563
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.4,26.1,0.0,False,90.563,14,90.757
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,90.757,15,90.742
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,15,True,1,15,30.0,26.1,0.0,False,90.742,16,90.541
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,16,True,1,16,30.1,26.1,0.0,False,90.541,17,90.508
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,17,True,1,17,29.8,26.1,0.0,False,90.508,18,90.546
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,18,True,1,18,29.9,26.0,0.0,False,90.546,19,90.691
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,19,True,1,19,29.9,26.0,0.0,False,90.691,20,90.763
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,23,29.7,25.9,0.0,False,89.159,24,89.132
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,24,29.4,25.9,0.0,False,89.132,25,89.156
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,25,29.4,25.8,0.0,False,89.156,26,89.199
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,26,29.3,25.8,0.0,False,89.199,27,89.037
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,27,29.4,25.8,0.0,False,89.037,28,89.177
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,28,29.4,25.8,0.0,False,89.177,29,89.359
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,29,29.4,25.8,0.0,False,89.359,30,89.275
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,30,29.3,25.8,0.0,False,89.275,31,89.548
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,31,29.1,25.7,0.0,False,89.548,32,89.565
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,32,29.3,25.7,0.0,False,89.565,33,90.062
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,33,29.0,25.7,0.0,False,90.062,34,89.627
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,34,29.2,25.7,0.0,False,89.627,35,90.238
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,35,28.9,25.7,0.0,False,90.238,36,89.747
+LEC,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,36,29.1,25.7,0.0,False,89.747,37,89.704
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,5,False,3,40,28.9,25.6,0.0,False,88.322,41,88.066
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,6,False,3,41,29.1,25.6,0.0,False,88.066,42,88.101
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,7,False,3,42,28.9,25.6,0.0,False,88.101,43,87.992
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,8,False,3,43,29.0,25.6,0.0,False,87.992,44,88.02
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,9,False,3,44,28.9,25.7,0.0,False,88.02,45,87.97
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,10,False,3,45,28.9,25.7,0.0,False,87.97,46,88.333
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,11,False,3,46,28.9,25.7,0.0,False,88.333,47,90.291
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,12,False,3,47,29.0,25.6,0.0,False,90.291,48,88.346
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,13,False,3,48,28.8,25.6,0.0,False,88.346,49,88.194
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,14,False,3,49,28.9,25.6,0.0,False,88.194,50,88.225
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,15,False,3,50,28.8,25.6,0.0,False,88.225,51,88.92
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,16,False,3,51,28.7,25.5,0.0,False,88.92,52,88.519
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,17,False,3,52,28.7,25.5,0.0,False,88.519,53,88.52
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,18,False,3,53,28.7,25.6,0.0,False,88.52,54,88.512
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,19,False,3,54,28.5,25.6,0.0,False,88.512,55,89.494
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,20,False,3,55,28.6,25.5,0.0,False,89.494,56,88.7
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,21,False,3,56,28.7,25.5,0.0,False,88.7,57,88.505
+LEC,Ferrari,2026,23,Yas Marina Circuit,SOFT,22,False,3,57,28.5,25.5,0.0,False,88.505,58,89.728
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,90.815,4,91.119
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,91.119,5,91.147
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,91.147,6,91.697
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,91.697,7,91.692
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.1,26.3,0.0,False,91.692,8,92.434
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,92.434,9,92.032
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.2,26.2,0.0,False,92.032,10,91.867
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,91.867,11,91.951
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.4,26.1,0.0,False,91.951,12,92.336
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,92.336,13,92.749
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,92.749,14,92.514
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,92.514,15,92.048
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,15,True,1,15,30.0,26.1,0.0,False,92.048,16,92.144
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,16,True,1,16,30.1,26.1,0.0,False,92.144,17,92.157
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,17,True,1,17,29.8,26.0,0.0,False,92.157,18,93.429
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,18,True,1,18,29.9,26.0,0.0,False,93.429,19,92.718
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,19,True,1,19,29.8,26.0,0.0,False,92.718,20,92.461
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,20,True,1,20,29.5,26.0,0.0,False,92.461,21,92.364
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,21,True,1,21,29.8,26.0,0.0,False,92.364,22,92.511
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,25,29.3,25.8,0.0,False,90.603,26,90.325
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,26,29.5,25.8,0.0,False,90.325,27,92.562
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,27,29.4,25.8,0.0,False,92.562,28,90.246
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,28,29.4,25.8,0.0,False,90.246,29,90.414
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,29,29.3,25.8,0.0,False,90.414,30,90.395
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,30,29.4,25.8,0.0,False,90.395,31,90.804
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,31,29.3,25.7,0.0,False,90.804,32,90.884
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,32,29.1,25.7,0.0,False,90.884,33,90.827
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,33,29.2,25.7,0.0,False,90.827,34,91.215
+STR,Aston Martin,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,34,29.0,25.7,0.0,False,91.215,35,91.129
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,3,True,3,39,28.9,25.6,0.0,False,91.629,40,90.695
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,4,True,3,40,29.1,25.6,0.0,False,90.695,41,89.479
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,5,True,3,41,28.9,25.6,0.0,False,89.479,42,91.841
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,6,True,3,42,29.0,25.6,0.0,False,91.841,43,89.56
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,7,True,3,43,28.9,25.7,0.0,False,89.56,44,89.884
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,8,True,3,44,28.9,25.7,0.0,False,89.884,45,90.072
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,9,True,3,45,28.9,25.7,0.0,False,90.072,46,89.996
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,10,True,3,46,29.0,25.6,0.0,False,89.996,47,90.141
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,11,True,3,47,28.8,25.6,0.0,False,90.141,48,90.102
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,12,True,3,48,28.9,25.6,0.0,False,90.102,49,90.089
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,13,True,3,49,28.9,25.6,0.0,False,90.089,50,90.246
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,14,True,3,50,28.7,25.5,0.0,False,90.246,51,90.359
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,15,True,3,51,28.5,25.5,0.0,False,90.359,52,90.256
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,16,True,3,52,28.7,25.6,0.0,False,90.256,53,90.221
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,17,True,3,53,28.5,25.6,0.0,False,90.221,54,90.228
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,18,True,3,54,28.6,25.5,0.0,False,90.228,55,90.336
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,19,True,3,55,28.6,25.5,0.0,False,90.336,56,90.43
+STR,Aston Martin,2026,23,Yas Marina Circuit,SOFT,20,True,3,56,28.5,25.5,0.0,False,90.43,57,89.864
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,3,True,1,3,30.8,26.3,0.0,False,90.97,4,90.995
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,4,True,1,4,30.8,26.3,0.0,False,90.995,5,91.201
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,5,True,1,5,30.4,26.3,0.0,False,91.201,6,91.824
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,6,True,1,6,30.5,26.3,0.0,False,91.824,7,91.771
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,7,True,1,7,30.1,26.3,0.0,False,91.771,8,92.4
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,8,True,1,8,30.4,26.2,0.0,False,92.4,9,91.946
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,9,True,1,9,30.2,26.2,0.0,False,91.946,10,91.79
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,10,True,1,10,30.1,26.2,0.0,False,91.79,11,92.039
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,11,True,1,11,30.4,26.1,0.0,False,92.039,12,92.467
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,12,True,1,12,30.2,26.1,0.0,False,92.467,13,92.716
+ALB,Williams,2026,23,Yas Marina Circuit,MEDIUM,13,True,1,13,30.1,26.1,0.0,False,92.716,14,92.344
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,2,True,2,17,29.8,26.0,0.0,False,91.112,18,90.459
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,3,True,2,18,29.9,26.0,0.0,False,90.459,19,90.466
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,4,True,2,19,29.8,26.0,0.0,False,90.466,20,90.583
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,5,True,2,20,29.5,26.0,0.0,False,90.583,21,90.424
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,6,True,2,21,29.8,26.0,0.0,False,90.424,22,90.611
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,7,True,2,22,29.7,25.9,0.0,False,90.611,23,90.732
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,8,True,2,23,29.7,25.9,0.0,False,90.732,24,90.73
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,9,True,2,24,29.3,25.8,0.0,False,90.73,25,90.642
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,10,True,2,25,29.4,25.8,0.0,False,90.642,26,90.991
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,11,True,2,26,29.5,25.8,0.0,False,90.991,27,90.626
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,12,True,2,27,29.4,25.8,0.0,False,90.626,28,91.087
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,13,True,2,28,29.4,25.8,0.0,False,91.087,29,91.296
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,14,True,2,29,29.4,25.8,0.0,False,91.296,30,91.257
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,15,True,2,30,29.4,25.8,0.0,False,91.257,31,90.962
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,16,True,2,31,29.1,25.7,0.0,False,90.962,32,91.16
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,17,True,2,32,29.1,25.7,0.0,False,91.16,33,91.736
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,18,True,2,33,29.0,25.7,0.0,False,91.736,34,91.864
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,19,True,2,34,29.0,25.7,0.0,False,91.864,35,91.234
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,20,True,2,35,29.1,25.7,0.0,False,91.234,36,91.023
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,21,True,2,36,29.1,25.7,0.0,False,91.023,37,91.293
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,24,True,2,39,29.1,25.6,0.0,False,90.974,40,91.099
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,25,True,2,40,29.1,25.6,0.0,False,91.099,41,91.406
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,2,True,3,44,28.9,25.7,0.0,False,92.826,45,88.532
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,3,True,3,45,28.9,25.7,0.0,False,88.532,46,88.798
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,4,True,3,46,29.0,25.6,0.0,False,88.798,47,88.716
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,5,True,3,47,28.8,25.6,0.0,False,88.716,48,88.627
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,6,True,3,48,28.9,25.6,0.0,False,88.627,49,88.826
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,7,True,3,49,28.9,25.6,0.0,False,88.826,50,88.67
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,8,True,3,50,28.7,25.5,0.0,False,88.67,51,89.137
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,9,True,3,51,28.7,25.5,0.0,False,89.137,52,89.053
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,10,True,3,52,28.7,25.6,0.0,False,89.053,53,89.236
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,11,True,3,53,28.5,25.6,0.0,False,89.236,54,89.968
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,12,True,3,54,28.6,25.5,0.0,False,89.968,55,91.465
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,13,True,3,55,28.7,25.5,0.0,False,91.465,56,89.879
+ALB,Williams,2026,23,Yas Marina Circuit,SOFT,14,True,3,56,28.5,25.5,0.0,False,89.879,57,92.39
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,90.628,4,90.83
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,90.83,5,90.86
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,90.86,6,91.314
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,91.314,7,91.194
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,91.194,8,90.982
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,90.982,9,91.106
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,91.106,10,91.292
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,91.292,11,91.342
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.4,26.1,0.0,False,91.342,12,91.414
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,91.414,13,91.429
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,91.429,14,91.763
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,91.763,15,91.797
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,15,True,1,15,30.0,26.1,0.0,False,91.797,16,91.547
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,16,True,1,16,30.1,26.1,0.0,False,91.547,17,91.5
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,17,True,1,17,29.8,26.0,0.0,False,91.5,18,91.448
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,18,True,1,18,29.9,26.0,0.0,False,91.448,19,91.316
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,22,29.7,25.9,0.0,False,90.85,23,91.725
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,23,29.7,25.9,0.0,False,91.725,24,91.066
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,24,29.3,25.8,0.0,False,91.066,25,89.827
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,25,29.4,25.8,0.0,False,89.827,26,90.224
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,26,29.5,25.8,0.0,False,90.224,27,90.747
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,27,29.4,25.8,0.0,False,90.747,28,90.872
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,28,29.4,25.8,0.0,False,90.872,29,91.259
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,29,29.4,25.8,0.0,False,91.259,30,90.478
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,30,29.4,25.8,0.0,False,90.478,31,91.029
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,31,29.1,25.7,0.0,False,91.029,32,90.851
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,32,29.1,25.7,0.0,False,90.851,33,90.907
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,33,29.0,25.7,0.0,False,90.907,34,90.778
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,34,29.0,25.7,0.0,False,90.778,35,90.514
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,35,28.9,25.7,0.0,False,90.514,36,90.796
+HUL,Audi,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,36,29.1,25.7,0.0,False,90.796,37,91.132
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,5,False,3,40,29.1,25.6,0.0,False,89.278,41,89.725
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,6,False,3,41,28.8,25.6,0.0,False,89.725,42,89.538
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,7,False,3,42,29.0,25.6,0.0,False,89.538,43,88.816
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,8,False,3,43,28.9,25.7,0.0,False,88.816,44,88.986
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,9,False,3,44,28.9,25.7,0.0,False,88.986,45,88.843
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,10,False,3,45,29.0,25.6,0.0,False,88.843,46,88.962
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,11,False,3,46,29.0,25.6,0.0,False,88.962,47,89.003
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,12,False,3,47,28.9,25.6,0.0,False,89.003,48,88.883
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,13,False,3,48,28.9,25.6,0.0,False,88.883,49,89.278
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,14,False,3,49,28.8,25.6,0.0,False,89.278,50,89.204
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,15,False,3,50,28.9,25.6,0.0,False,89.204,51,89.464
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,16,False,3,51,28.7,25.5,0.0,False,89.464,52,89.419
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,17,False,3,52,28.5,25.5,0.0,False,89.419,53,89.679
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,18,False,3,53,28.5,25.6,0.0,False,89.679,54,89.895
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,19,False,3,54,28.5,25.6,0.0,False,89.895,55,90.73
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,20,False,3,55,28.7,25.5,0.0,False,90.73,56,89.667
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,21,False,3,56,28.6,25.5,0.0,False,89.667,57,89.292
+HUL,Audi,2026,23,Yas Marina Circuit,SOFT,22,False,3,57,0.0,25.5,0.0,False,89.292,58,89.075
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,3,30.8,26.3,0.0,False,90.825,4,90.91
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,4,30.8,26.3,0.0,False,90.91,5,91.134
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,5,30.4,26.3,0.0,False,91.134,6,91.426
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,6,30.5,26.3,0.0,False,91.426,7,91.107
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,7,30.5,26.3,0.0,False,91.107,8,91.33
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,8,30.4,26.2,0.0,False,91.33,9,91.101
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,9,30.2,26.2,0.0,False,91.101,10,91.201
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,10,30.1,26.2,0.0,False,91.201,11,91.374
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,11,30.4,26.1,0.0,False,91.374,12,91.2
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,12,30.2,26.1,0.0,False,91.2,13,91.183
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,13,30.1,26.1,0.0,False,91.183,14,91.28
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,14,30.3,26.1,0.0,False,91.28,15,91.451
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,15,30.0,26.1,0.0,False,91.451,16,91.444
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,16,30.1,26.1,0.0,False,91.444,17,91.5
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,17,29.8,26.0,0.0,False,91.5,18,91.387
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,18,29.9,26.0,0.0,False,91.387,19,91.331
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,19,29.8,26.0,0.0,False,91.331,20,91.366
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,19,True,2,20,29.8,26.0,0.0,False,91.366,21,90.977
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,23,True,2,24,29.3,25.8,0.0,False,89.659,25,89.755
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,24,True,2,25,29.4,25.8,0.0,False,89.755,26,89.867
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,25,True,2,26,29.5,25.8,0.0,False,89.867,27,90.145
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,26,True,2,27,29.4,25.8,0.0,False,90.145,28,89.981
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,27,True,2,28,29.4,25.8,0.0,False,89.981,29,90.295
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,28,True,2,29,29.4,25.8,0.0,False,90.295,30,90.24
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,29,True,2,30,29.4,25.8,0.0,False,90.24,31,90.018
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,30,True,2,31,29.1,25.7,0.0,False,90.018,32,90.288
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,31,True,2,32,29.1,25.7,0.0,False,90.288,33,90.271
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,32,True,2,33,29.0,25.7,0.0,False,90.271,34,90.377
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,33,True,2,34,29.0,25.7,0.0,False,90.377,35,90.202
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,34,True,2,35,28.9,25.7,0.0,False,90.202,36,90.424
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,35,True,2,36,29.1,25.7,0.0,False,90.424,37,90.513
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,38,True,2,39,29.1,25.6,0.0,False,90.501,40,90.443
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,39,True,2,40,28.9,25.6,0.0,False,90.443,41,90.481
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,40,True,2,41,28.8,25.6,0.0,False,90.481,42,90.362
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,41,True,2,42,28.9,25.6,0.0,False,90.362,43,90.625
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,42,True,2,43,28.9,25.7,0.0,False,90.625,44,90.432
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,43,True,2,44,28.9,25.7,0.0,False,90.432,45,90.581
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,44,True,2,45,29.0,25.6,0.0,False,90.581,46,90.662
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,45,True,2,46,28.9,25.7,0.0,False,90.662,47,90.452
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,46,True,2,47,28.9,25.6,0.0,False,90.452,48,90.774
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,47,True,2,48,28.8,25.6,0.0,False,90.774,49,90.767
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,48,True,2,49,28.8,25.6,0.0,False,90.767,50,90.686
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,49,True,2,50,28.9,25.6,0.0,False,90.686,51,90.533
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,50,True,2,51,28.7,25.5,0.0,False,90.533,52,90.767
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,51,True,2,52,28.5,25.5,0.0,False,90.767,53,90.685
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,52,True,2,53,28.5,25.6,0.0,False,90.685,54,90.662
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,53,True,2,54,28.5,25.6,0.0,False,90.662,55,90.759
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,54,True,2,55,28.7,25.5,0.0,False,90.759,56,90.705
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,55,True,2,56,28.6,25.5,0.0,False,90.705,57,91.048
+LAW,Racing Bulls,2026,23,Yas Marina Circuit,MEDIUM,56,True,2,57,0.0,25.5,0.0,False,91.048,58,90.848
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,3,True,1,3,30.8,26.3,0.0,False,91.099,4,90.815
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,4,True,1,4,30.8,26.3,0.0,False,90.815,5,90.94
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,5,True,1,5,30.4,26.3,0.0,False,90.94,6,91.402
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,6,True,1,6,30.5,26.3,0.0,False,91.402,7,91.832
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,7,True,1,7,30.1,26.3,0.0,False,91.832,8,92.433
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,8,True,1,8,30.4,26.2,0.0,False,92.433,9,92.035
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,9,True,1,9,30.2,26.2,0.0,False,92.035,10,92.017
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,10,True,1,10,30.1,26.2,0.0,False,92.017,11,92.051
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,11,True,1,11,30.4,26.1,0.0,False,92.051,12,92.437
+COL,Alpine,2026,23,Yas Marina Circuit,MEDIUM,12,True,1,12,30.2,26.1,0.0,False,92.437,13,92.801
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,2,True,2,16,29.8,26.1,0.0,False,90.058,17,90.241
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,3,True,2,17,29.8,26.0,0.0,False,90.241,18,90.38
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,4,True,2,18,29.9,26.0,0.0,False,90.38,19,89.792
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,5,True,2,19,29.8,26.0,0.0,False,89.792,20,90.386
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,6,True,2,20,29.5,26.0,0.0,False,90.386,21,90.443
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,7,True,2,21,29.8,26.0,0.0,False,90.443,22,90.443
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,8,True,2,22,29.7,25.9,0.0,False,90.443,23,90.58
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,9,True,2,23,29.7,25.9,0.0,False,90.58,24,90.744
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,10,True,2,24,29.3,25.8,0.0,False,90.744,25,90.44
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,11,True,2,25,29.4,25.8,0.0,False,90.44,26,90.703
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,12,True,2,26,29.5,25.8,0.0,False,90.703,27,90.86
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,13,True,2,27,29.4,25.8,0.0,False,90.86,28,90.988
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,14,True,2,28,29.4,25.8,0.0,False,90.988,29,91.164
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,15,True,2,29,29.4,25.8,0.0,False,91.164,30,91.117
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,16,True,2,30,29.4,25.8,0.0,False,91.117,31,91.211
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,17,True,2,31,29.1,25.7,0.0,False,91.211,32,91.409
+COL,Alpine,2026,23,Yas Marina Circuit,HARD,18,True,2,32,29.1,25.7,0.0,False,91.409,33,91.278
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,5,True,3,39,29.1,25.6,0.0,False,88.587,40,88.649
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,6,True,3,40,29.1,25.6,0.0,False,88.649,41,88.883
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,7,True,3,41,28.8,25.6,0.0,False,88.883,42,88.857
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,8,True,3,42,29.0,25.6,0.0,False,88.857,43,88.826
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,9,True,3,43,28.9,25.7,0.0,False,88.826,44,88.91
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,10,True,3,44,28.9,25.7,0.0,False,88.91,45,88.841
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,11,True,3,45,29.0,25.6,0.0,False,88.841,46,89.086
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,12,True,3,46,29.0,25.6,0.0,False,89.086,47,89.194
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,13,True,3,47,28.9,25.6,0.0,False,89.194,48,89.239
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,14,True,3,48,28.9,25.6,0.0,False,89.239,49,89.431
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,15,True,3,49,28.8,25.6,0.0,False,89.431,50,89.301
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,16,True,3,50,28.7,25.5,0.0,False,89.301,51,89.262
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,17,True,3,51,28.7,25.5,0.0,False,89.262,52,89.302
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,18,True,3,52,28.7,25.6,0.0,False,89.302,53,89.372
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,19,True,3,53,28.5,25.6,0.0,False,89.372,54,89.3
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,20,True,3,54,28.5,25.6,0.0,False,89.3,55,89.485
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,21,True,3,55,28.7,25.5,0.0,False,89.485,56,89.341
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,22,True,3,56,28.6,25.5,0.0,False,89.341,57,89.132
+COL,Alpine,2026,23,Yas Marina Circuit,SOFT,23,True,3,57,0.0,25.5,0.0,False,89.132,58,89.121
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,89.234,4,89.426
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,89.426,5,89.428
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,89.428,6,89.691
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,89.691,7,89.838
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,89.838,8,89.964
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,89.964,9,90.153
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,90.153,10,90.221
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,90.221,11,90.158
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.2,26.2,0.0,False,90.158,12,90.188
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,90.188,13,90.369
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.4,26.1,0.0,False,90.369,14,90.446
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,90.446,15,90.263
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,18,29.9,26.0,0.0,False,88.711,19,88.833
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,19,29.8,26.0,0.0,False,88.833,20,88.987
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,20,29.8,26.0,0.0,False,88.987,21,89.266
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,21,29.8,26.0,0.0,False,89.266,22,89.303
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,22,29.6,25.9,0.0,False,89.303,23,89.556
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,23,29.7,25.9,0.0,False,89.556,24,89.801
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,24,29.4,25.9,0.0,False,89.801,25,90.036
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,25,29.4,25.8,0.0,False,90.036,26,89.664
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,26,29.3,25.8,0.0,False,89.664,27,89.418
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,27,29.4,25.8,0.0,False,89.418,28,89.394
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,28,29.4,25.8,0.0,False,89.394,29,90.366
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,29,29.4,25.8,0.0,False,90.366,30,90.365
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,30,29.3,25.8,0.0,False,90.365,31,90.167
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,31,29.1,25.7,0.0,False,90.167,32,90.215
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,32,29.3,25.7,0.0,False,90.215,33,90.276
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,33,29.0,25.7,0.0,False,90.276,34,89.955
+HAM,Ferrari,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,34,29.2,25.7,0.0,False,89.955,35,90.315
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,7,False,3,40,28.9,25.6,0.0,False,87.965,41,88.018
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,8,False,3,41,29.1,25.6,0.0,False,88.018,42,87.854
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,9,False,3,42,28.9,25.6,0.0,False,87.854,43,88.126
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,10,False,3,43,29.0,25.6,0.0,False,88.126,44,87.508
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,11,False,3,44,28.9,25.7,0.0,False,87.508,45,87.937
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,12,False,3,45,28.9,25.7,0.0,False,87.937,46,88.0
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,13,False,3,46,28.9,25.7,0.0,False,88.0,47,88.165
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,14,False,3,47,29.0,25.6,0.0,False,88.165,48,88.201
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,15,False,3,48,28.8,25.6,0.0,False,88.201,49,88.342
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,16,False,3,49,28.9,25.6,0.0,False,88.342,50,88.42
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,17,False,3,50,28.8,25.6,0.0,False,88.42,51,90.211
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,18,False,3,51,28.7,25.5,0.0,False,90.211,52,88.698
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,19,False,3,52,28.7,25.5,0.0,False,88.698,53,88.444
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,20,False,3,53,28.7,25.6,0.0,False,88.444,54,88.607
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,21,False,3,54,28.5,25.6,0.0,False,88.607,55,88.007
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,22,False,3,55,28.6,25.5,0.0,False,88.007,56,88.578
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,23,False,3,56,28.7,25.5,0.0,False,88.578,57,88.486
+HAM,Ferrari,2026,23,Yas Marina Circuit,SOFT,24,False,3,57,28.5,25.5,0.0,False,88.486,58,89.32
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,91.57,4,90.837
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,90.837,5,90.974
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.1,26.3,0.0,False,90.974,6,91.383
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,91.383,7,91.032
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.1,26.3,0.0,False,91.032,8,91.427
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,91.427,9,91.942
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.2,26.2,0.0,False,91.942,10,92.185
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,92.185,11,91.996
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.4,26.1,0.0,False,91.996,12,92.304
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,92.304,13,93.004
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,93.004,14,92.504
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,92.504,15,91.654
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,15,True,1,15,30.0,26.1,0.0,False,91.654,16,91.957
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,16,True,1,16,30.1,26.1,0.0,False,91.957,17,92.028
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,17,True,1,17,29.8,26.0,0.0,False,92.028,18,91.619
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,18,True,1,18,29.9,26.0,0.0,False,91.619,19,92.282
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,19,True,1,19,29.8,26.0,0.0,False,92.282,20,92.59
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,20,True,1,20,29.8,26.0,0.0,False,92.59,21,92.85
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,21,True,1,21,29.8,26.0,0.0,False,92.85,22,92.456
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,22,True,1,22,29.7,25.9,0.0,False,92.456,23,93.301
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,26,29.5,25.8,0.0,False,89.793,27,89.939
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,27,29.4,25.8,0.0,False,89.939,28,90.079
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,28,29.4,25.8,0.0,False,90.079,29,89.92
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,29,29.3,25.8,0.0,False,89.92,30,90.071
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,30,29.4,25.8,0.0,False,90.071,31,90.92
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,31,29.3,25.7,0.0,False,90.92,32,90.976
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,32,29.1,25.7,0.0,False,90.976,33,90.79
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,33,29.2,25.7,0.0,False,90.79,34,90.372
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,34,29.0,25.7,0.0,False,90.372,35,91.109
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,35,29.1,25.7,0.0,False,91.109,36,91.025
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,39,29.1,25.6,0.0,False,90.521,40,91.092
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,2,True,3,43,28.9,25.7,0.0,False,89.977,44,88.862
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,3,True,3,44,28.9,25.7,0.0,False,88.862,45,88.799
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,4,True,3,45,28.9,25.7,0.0,False,88.799,46,88.887
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,5,True,3,46,29.0,25.6,0.0,False,88.887,47,89.002
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,6,True,3,47,28.8,25.6,0.0,False,89.002,48,88.865
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,7,True,3,48,28.9,25.6,0.0,False,88.865,49,88.86
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,8,True,3,49,28.9,25.6,0.0,False,88.86,50,89.071
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,9,True,3,50,28.7,25.5,0.0,False,89.071,51,90.683
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,10,True,3,51,28.5,25.5,0.0,False,90.683,52,89.128
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,11,True,3,52,28.7,25.6,0.0,False,89.128,53,89.104
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,12,True,3,53,28.5,25.6,0.0,False,89.104,54,89.165
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,13,True,3,54,28.6,25.5,0.0,False,89.165,55,89.32
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,14,True,3,55,28.7,25.5,0.0,False,89.32,56,89.518
+CAM,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,15,True,3,56,28.5,25.5,0.0,False,89.518,57,90.016
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,90.78,4,91.049
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,91.049,5,91.263
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,91.263,6,92.923
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,92.923,7,91.424
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,91.424,8,91.462
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,91.462,9,91.678
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.2,26.2,0.0,False,91.678,10,91.455
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,91.455,11,91.507
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.4,26.1,0.0,False,91.507,12,91.715
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,91.715,13,91.685
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,91.685,14,91.828
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,91.828,15,91.64
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,15,True,1,15,30.0,26.1,0.0,False,91.64,16,91.836
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,16,True,1,16,30.1,26.1,0.0,False,91.836,17,91.873
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,20,29.5,26.0,0.0,False,90.304,21,90.251
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,21,29.8,26.0,0.0,False,90.251,22,90.344
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,22,29.7,25.9,0.0,False,90.344,23,90.384
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,23,29.7,25.9,0.0,False,90.384,24,90.71
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,24,29.3,25.8,0.0,False,90.71,25,90.704
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,25,29.4,25.8,0.0,False,90.704,26,90.765
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,26,29.5,25.8,0.0,False,90.765,27,90.967
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,27,29.4,25.8,0.0,False,90.967,28,90.887
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,28,29.4,25.8,0.0,False,90.887,29,91.298
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,29,29.4,25.8,0.0,False,91.298,30,91.435
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,30,29.4,25.8,0.0,False,91.435,31,91.509
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,31,29.1,25.7,0.0,False,91.509,32,92.061
+SAI,Williams,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,32,29.1,25.7,0.0,False,92.061,33,91.958
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,5,True,3,39,29.1,25.6,0.0,False,89.886,40,89.687
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,6,True,3,40,29.1,25.6,0.0,False,89.687,41,89.804
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,7,True,3,41,28.8,25.6,0.0,False,89.804,42,89.925
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,8,True,3,42,29.0,25.6,0.0,False,89.925,43,91.453
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,9,True,3,43,28.9,25.7,0.0,False,91.453,44,93.263
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,10,True,3,44,28.9,25.7,0.0,False,93.263,45,91.568
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,11,True,3,45,29.0,25.6,0.0,False,91.568,46,89.896
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,12,True,3,46,29.0,25.6,0.0,False,89.896,47,89.742
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,13,True,3,47,28.9,25.6,0.0,False,89.742,48,89.357
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,14,True,3,48,28.9,25.6,0.0,False,89.357,49,89.585
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,15,True,3,49,28.8,25.6,0.0,False,89.585,50,89.581
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,16,True,3,50,28.7,25.5,0.0,False,89.581,51,89.84
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,17,True,3,51,28.7,25.5,0.0,False,89.84,52,89.727
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,18,True,3,52,28.7,25.6,0.0,False,89.727,53,92.176
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,19,True,3,53,28.5,25.6,0.0,False,92.176,54,90.994
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,20,True,3,54,28.6,25.5,0.0,False,90.994,55,90.24
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,21,True,3,55,28.7,25.5,0.0,False,90.24,56,91.262
+SAI,Williams,2026,23,Yas Marina Circuit,SOFT,22,True,3,56,28.5,25.5,0.0,False,91.262,57,89.647
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,6,False,1,3,30.8,26.3,0.0,False,89.857,4,89.501
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,7,False,1,4,30.8,26.3,0.0,False,89.501,5,89.636
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,8,False,1,5,30.4,26.3,0.0,False,89.636,6,89.631
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,9,False,1,6,30.5,26.3,0.0,False,89.631,7,89.66
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,10,False,1,7,30.5,26.3,0.0,False,89.66,8,89.752
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,11,False,1,8,30.4,26.2,0.0,False,89.752,9,89.788
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,12,False,1,9,30.4,26.3,0.0,False,89.788,10,89.844
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,13,False,1,10,30.1,26.2,0.0,False,89.844,11,90.075
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,14,False,1,11,30.2,26.2,0.0,False,90.075,12,90.154
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,15,False,1,12,30.2,26.1,0.0,False,90.154,13,90.24
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,16,False,1,13,30.4,26.1,0.0,False,90.24,14,90.131
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,17,False,1,14,30.3,26.1,0.0,False,90.131,15,90.09
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,18,False,1,15,30.0,26.1,0.0,False,90.09,16,89.574
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,19,False,1,16,30.1,26.1,0.0,False,89.574,17,89.933
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,20,False,1,17,29.8,26.1,0.0,False,89.933,18,89.908
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,21,29.8,26.0,0.0,False,88.576,22,88.445
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,22,29.6,25.9,0.0,False,88.445,23,88.913
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,23,29.7,25.9,0.0,False,88.913,24,90.321
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,24,29.4,25.9,0.0,False,90.321,25,90.485
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,25,29.3,25.8,0.0,False,90.485,26,89.818
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,26,29.3,25.8,0.0,False,89.818,27,89.129
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,27,29.5,25.8,0.0,False,89.129,28,89.125
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,28,29.4,25.8,0.0,False,89.125,29,89.274
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,29,29.4,25.8,0.0,False,89.274,30,89.455
+RUS,Mercedes,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,30,29.3,25.8,0.0,False,89.455,31,89.376
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,5,False,3,34,29.2,25.7,0.0,False,88.793,35,88.296
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,6,False,3,35,28.9,25.7,0.0,False,88.296,36,88.016
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,7,False,3,36,29.1,25.7,0.0,False,88.016,37,88.323
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,11,False,3,40,28.9,25.6,0.0,False,87.85,41,88.887
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,12,False,3,41,29.1,25.6,0.0,False,88.887,42,88.742
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,13,False,3,42,28.8,25.6,0.0,False,88.742,43,88.268
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,14,False,3,43,29.0,25.6,0.0,False,88.268,44,88.216
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,15,False,3,44,28.9,25.7,0.0,False,88.216,45,88.739
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,16,False,3,45,28.9,25.7,0.0,False,88.739,46,88.815
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,17,False,3,46,29.0,25.6,0.0,False,88.815,47,88.605
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,18,False,3,47,29.0,25.6,0.0,False,88.605,48,88.304
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,19,False,3,48,28.9,25.6,0.0,False,88.304,49,88.588
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,20,False,3,49,28.9,25.6,0.0,False,88.588,50,88.29
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,21,False,3,50,28.8,25.6,0.0,False,88.29,51,88.359
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,22,False,3,51,28.7,25.5,0.0,False,88.359,52,88.567
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,23,False,3,52,28.7,25.5,0.0,False,88.567,53,88.745
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,24,False,3,53,28.7,25.6,0.0,False,88.745,54,89.226
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,25,False,3,54,28.5,25.6,0.0,False,89.226,55,88.873
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,26,False,3,55,28.6,25.5,0.0,False,88.873,56,89.341
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,27,False,3,56,28.7,25.5,0.0,False,89.341,57,90.05
+RUS,Mercedes,2026,23,Yas Marina Circuit,SOFT,28,False,3,57,28.5,25.5,0.0,False,90.05,58,90.393
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,3,True,1,3,30.8,26.3,0.0,False,92.428,4,91.568
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,4,True,1,4,30.8,26.3,0.0,False,91.568,5,91.939
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,5,True,1,5,30.1,26.3,0.0,False,91.939,6,92.536
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,6,True,1,6,30.5,26.3,0.0,False,92.536,7,93.011
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,7,True,1,7,30.1,26.3,0.0,False,93.011,8,93.302
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,8,True,1,8,30.4,26.2,0.0,False,93.302,9,92.723
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,9,True,1,9,30.2,26.2,0.0,False,92.723,10,93.193
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,10,True,1,10,30.1,26.2,0.0,False,93.193,11,93.314
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,11,True,1,11,30.4,26.1,0.0,False,93.314,12,93.028
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,12,True,1,12,30.2,26.1,0.0,False,93.028,13,93.181
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,13,True,1,13,30.1,26.1,0.0,False,93.181,14,93.139
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,14,True,1,14,30.0,26.1,0.0,False,93.139,15,93.32
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,15,True,1,15,30.0,26.1,0.0,False,93.32,16,93.273
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,16,True,1,16,29.8,26.1,0.0,False,93.273,17,93.812
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,17,True,1,17,29.8,26.0,0.0,False,93.812,18,94.346
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,18,True,1,18,29.9,26.0,0.0,False,94.346,19,93.689
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,19,True,1,19,29.8,26.0,0.0,False,93.689,20,93.497
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,20,True,1,20,29.5,26.0,0.0,False,93.497,21,93.543
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,21,True,1,21,29.8,26.0,0.0,False,93.543,22,93.867
+BOT,Cadillac,2026,23,Yas Marina Circuit,MEDIUM,22,True,1,22,29.7,25.9,0.0,False,93.867,23,96.38
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,5,False,1,3,30.8,26.3,0.0,False,89.615,4,89.391
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,6,False,1,4,30.8,26.3,0.0,False,89.391,5,89.4
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,7,False,1,5,30.4,26.3,0.0,False,89.4,6,89.586
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,8,False,1,6,30.5,26.3,0.0,False,89.586,7,89.683
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,9,False,1,7,30.5,26.3,0.0,False,89.683,8,89.71
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,10,False,1,8,30.4,26.2,0.0,False,89.71,9,89.831
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,11,False,1,9,30.4,26.3,0.0,False,89.831,10,89.856
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,12,False,1,10,30.1,26.2,0.0,False,89.856,11,89.894
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,13,False,1,11,30.2,26.2,0.0,False,89.894,12,90.111
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,14,False,1,12,30.2,26.1,0.0,False,90.111,13,90.365
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,15,False,1,13,30.4,26.1,0.0,False,90.365,14,90.029
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,16,False,1,14,30.3,26.1,0.0,False,90.029,15,90.24
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,17,False,1,15,30.0,26.1,0.0,False,90.24,16,89.914
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,18,False,1,16,30.1,26.1,0.0,False,89.914,17,89.747
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,19,False,1,17,29.8,26.1,0.0,False,89.747,18,89.878
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,20,False,1,18,29.9,26.0,0.0,False,89.878,19,90.048
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,21,False,1,19,29.9,26.0,0.0,False,90.048,20,90.212
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,22,False,1,20,29.8,26.0,0.0,False,90.212,21,90.01
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,23,False,1,21,29.5,26.0,0.0,False,90.01,22,90.261
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,24,False,1,22,29.6,25.9,0.0,False,90.261,23,90.232
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,25,False,1,23,29.7,25.9,0.0,False,90.232,24,90.264
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,26,False,1,24,29.4,25.9,0.0,False,90.264,25,90.464
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,27,False,1,25,29.3,25.8,0.0,False,90.464,26,90.185
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,28,False,1,26,29.3,25.8,0.0,False,90.185,27,90.186
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,29,False,1,27,29.5,25.8,0.0,False,90.186,28,90.067
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,30,False,1,28,29.4,25.8,0.0,False,90.067,29,90.116
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,31,False,1,29,29.4,25.8,0.0,False,90.116,30,90.332
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,32,False,1,30,29.3,25.8,0.0,False,90.332,31,90.251
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,33,False,1,31,29.4,25.8,0.0,False,90.251,32,90.77
+PIA,McLaren,2026,23,Yas Marina Circuit,SOFT,34,False,1,32,29.3,25.7,0.0,False,90.77,33,90.594
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,36,29.1,25.7,0.0,False,88.274,37,88.07
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,40,29.1,25.6,0.0,False,88.335,41,88.199
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,41,29.1,25.6,0.0,False,88.199,42,88.281
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,42,28.8,25.6,0.0,False,88.281,43,88.325
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,43,29.0,25.6,0.0,False,88.325,44,88.585
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,44,28.9,25.7,0.0,False,88.585,45,88.711
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,45,28.9,25.7,0.0,False,88.711,46,88.311
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,46,29.0,25.6,0.0,False,88.311,47,88.176
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,47,29.0,25.6,0.0,False,88.176,48,88.448
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,48,28.9,25.6,0.0,False,88.448,49,88.29
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,49,28.9,25.6,0.0,False,88.29,50,88.611
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,16,True,2,50,28.8,25.6,0.0,False,88.611,51,88.653
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,17,True,2,51,28.7,25.5,0.0,False,88.653,52,88.372
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,18,True,2,52,28.7,25.5,0.0,False,88.372,53,88.784
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,19,True,2,53,28.7,25.6,0.0,False,88.784,54,88.627
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,20,True,2,54,28.5,25.6,0.0,False,88.627,55,88.75
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,21,True,2,55,28.6,25.5,0.0,False,88.75,56,88.785
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,22,True,2,56,28.7,25.5,0.0,False,88.785,57,90.009
+PIA,McLaren,2026,23,Yas Marina Circuit,MEDIUM,23,True,2,57,28.5,25.5,0.0,False,90.009,58,89.216
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,3,True,1,3,30.8,26.3,0.0,False,90.701,4,90.65
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,4,True,1,4,30.8,26.3,0.0,False,90.65,5,90.746
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,5,True,1,5,30.4,26.3,0.0,False,90.746,6,91.013
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,6,True,1,6,30.5,26.3,0.0,False,91.013,7,91.092
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,7,True,1,7,30.5,26.3,0.0,False,91.092,8,90.857
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,8,True,1,8,30.4,26.2,0.0,False,90.857,9,91.27
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,9,True,1,9,30.4,26.3,0.0,False,91.27,10,91.309
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,10,True,1,10,30.1,26.2,0.0,False,91.309,11,91.242
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,11,True,1,11,30.2,26.2,0.0,False,91.242,12,91.246
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,12,True,1,12,30.2,26.1,0.0,False,91.246,13,91.574
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,13,True,1,13,30.1,26.1,0.0,False,91.574,14,91.526
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,14,True,1,14,30.3,26.1,0.0,False,91.526,15,91.306
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,15,True,1,15,30.0,26.1,0.0,False,91.306,16,91.516
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,16,True,1,16,30.1,26.1,0.0,False,91.516,17,91.213
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,17,True,1,17,29.8,26.0,0.0,False,91.213,18,91.621
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,18,True,1,18,29.9,26.0,0.0,False,91.621,19,91.326
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,19,True,1,19,29.8,26.0,0.0,False,91.326,20,91.223
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,2,True,2,23,29.7,25.9,0.0,False,90.646,24,90.595
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,3,True,2,24,29.3,25.8,0.0,False,90.595,25,90.519
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,4,True,2,25,29.4,25.8,0.0,False,90.519,26,90.456
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,5,True,2,26,29.5,25.8,0.0,False,90.456,27,91.313
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,6,True,2,27,29.4,25.8,0.0,False,91.313,28,91.05
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,7,True,2,28,29.4,25.8,0.0,False,91.05,29,90.594
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,8,True,2,29,29.4,25.8,0.0,False,90.594,30,90.739
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,9,True,2,30,29.4,25.8,0.0,False,90.739,31,90.787
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,10,True,2,31,29.1,25.7,0.0,False,90.787,32,90.721
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,11,True,2,32,29.1,25.7,0.0,False,90.721,33,90.712
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,12,True,2,33,29.0,25.7,0.0,False,90.712,34,90.82
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,13,True,2,34,29.0,25.7,0.0,False,90.82,35,90.736
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,14,True,2,35,28.9,25.7,0.0,False,90.736,36,90.842
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,MEDIUM,15,True,2,36,29.1,25.7,0.0,False,90.842,37,91.083
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,2,True,3,40,29.1,25.6,0.0,False,89.091,41,89.284
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,3,True,3,41,28.8,25.6,0.0,False,89.284,42,89.052
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,4,True,3,42,29.0,25.6,0.0,False,89.052,43,89.047
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,5,True,3,43,28.9,25.7,0.0,False,89.047,44,89.158
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,6,True,3,44,28.9,25.7,0.0,False,89.158,45,89.193
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,7,True,3,45,29.0,25.6,0.0,False,89.193,46,89.073
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,8,True,3,46,29.0,25.6,0.0,False,89.073,47,88.953
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,9,True,3,47,28.9,25.6,0.0,False,88.953,48,88.998
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,10,True,3,48,28.9,25.6,0.0,False,88.998,49,89.435
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,11,True,3,49,28.8,25.6,0.0,False,89.435,50,89.235
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,12,True,3,50,28.9,25.6,0.0,False,89.235,51,89.299
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,13,True,3,51,28.7,25.5,0.0,False,89.299,52,89.517
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,14,True,3,52,28.5,25.5,0.0,False,89.517,53,89.627
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,15,True,3,53,28.5,25.6,0.0,False,89.627,54,89.18
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,16,True,3,54,28.5,25.6,0.0,False,89.18,55,89.135
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,17,True,3,55,28.7,25.5,0.0,False,89.135,56,89.17
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,18,True,3,56,28.6,25.5,0.0,False,89.17,57,89.394
+BEA,Haas F1 Team,2026,23,Yas Marina Circuit,SOFT,19,True,3,57,0.0,25.5,0.0,False,89.394,58,89.491
